@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://wolff.solutions">
-    <img src="https://wolff.solutions/wolff-logo.png" alt="Wolff Solutions" width="120" />
+    <img src="https://raw.githubusercontent.com/WolffSolutions/.github/main/profile/wolff-logo.png" alt="Wolff Solutions" width="120" />
   </a>
 
   <h1>Wolff Solutions</h1>
